@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Sunnyside Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="frame-strip"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="dot"></span> Sunnyside Commons</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="join.html">Join</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <span class="eyebrow-pin">📌 GET IN TOUCH</span>
+    <h1 class="hero-title">Say hello, or post something</h1>
+    <p class="hero-sub">Have an event for the board, a question, or just want to say hi? Reach out below.</p>
+  </header>
+
+  <section class="tight">
+    <div class="wrap two-col">
+      <div class="form-banner wide">
+        <h2 class="join-title">Send a message</h2>
+        <p class="join-sub">Want something posted to the board? Tell us the what, when, and where.</p>
+        <form class="site-form stacked" id="contactForm" novalidate>
+          <input type="text" id="contactName" placeholder="Your name" autocomplete="name" required>
+          <input type="email" id="contactEmail" placeholder="you@email.com" autocomplete="email" required>
+          <textarea id="contactMessage" placeholder="What's on your mind?" required></textarea>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+        <p class="form-error" id="contactError">Looks like the email or message is missing — mind checking both?</p>
+        <p class="form-msg" id="contactMsg">📌 Got it — we'll get back to you soon.</p>
+      </div>
+
+      <div>
+        <ul class="contact-list">
+          <li class="mail">hello@sunnysidecommons.org</li>
+          <li>Posted notices live at the corner of Maple &amp; 5th</li>
+          <li class="clock">We usually reply within a couple of days</li>
+        </ul>
+
+        <div style="margin-top: 36px;">
+          <details class="faq-item">
+            <summary>How do I get an event posted?</summary>
+            <p>Send the what, when, and where through the form, or email us directly. We post most things within a few days.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there a cost to post or attend?</summary>
+            <p>No. The board, the mailing list, and every event listed here are free.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need to live in the neighborhood?</summary>
+            <p>Not to attend — everyone's welcome at the events. Posting is reserved for things happening locally.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Sunnyside Commons · Run by neighbors since 2014 · <a href="mailto:hello@sunnysidecommons.org">hello@sunnysidecommons.org</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

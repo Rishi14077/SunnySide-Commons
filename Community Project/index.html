@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunnyside Commons — The Neighborhood Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="frame-strip"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="dot"></span> Sunnyside Commons</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="join.html">Join</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <span class="eyebrow-pin">📌 SUNNYSIDE COMMONS</span>
+    <h1 class="hero-title">Everything happening on our block, in one place.</h1>
+    <p class="hero-sub">No app to download, no group to request. Just the neighborhood board — markets, workdays, potlucks, and the occasional movie on the green — kept up to date by the people who show up.</p>
+    <div class="hero-cta">
+      <a href="events.html" class="btn btn-primary">See what's posted</a>
+      <a href="join.html" class="btn btn-secondary">Get pinned to the list</a>
+    </div>
+    <div class="scrap scrap-1"><span class="pin pin--green"></span>est. 2014</div>
+    <div class="scrap scrap-2"><span class="pin pin--navy"></span>run by neighbors,<br>not a committee</div>
+  </header>
+
+  <section id="this-week">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-label">Fresh on the board</div>
+        <h2 class="section-title">This week, around the corner</h2>
+      </div>
+
+      <div class="note-grid">
+        <article class="note" data-category="market">
+          <span class="pin pin--red"></span>
+          <p class="note-date">SAT · 8:00–1:00</p>
+          <h3 class="note-title">Farmers Market on the Green</h3>
+          <p class="note-location">📍 Commons Green</p>
+          <p class="note-desc">Local produce, baked goods, and whoever's pickling this week.</p>
+          <a class="note-rsvp" href="events.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="workshop">
+          <span class="pin pin--navy"></span>
+          <p class="note-date">THU · 6:00 PM</p>
+          <h3 class="note-title">Repair Café: Fix It, Don't Toss It</h3>
+          <p class="note-location">📍 Library Annex</p>
+          <p class="note-desc">Bring a broken toaster, lamp, or chair. Leave with one that works.</p>
+          <a class="note-rsvp" href="events.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="social">
+          <span class="pin pin--green"></span>
+          <p class="note-date">FRI · 6:30 PM</p>
+          <h3 class="note-title">Neighbors' Potluck Supper</h3>
+          <p class="note-location">📍 Community Hall</p>
+          <p class="note-desc">Bring a dish, take home a different dish. Tradition, not a rule.</p>
+          <a class="note-rsvp" href="events.html">Details →</a>
+        </article>
+      </div>
+
+      <div class="section-foot">
+        <a href="events.html" class="btn btn-secondary">See the full board →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about-teaser">
+    <div class="wrap">
+      <div class="paper-card">
+        <p>Sunnyside Commons started as an actual corkboard outside the corner café — a place to post a garage sale, a missing cat, a Tuesday potluck. A few of us got tired of retaping flyers in the rain, so we moved it here.</p>
+        <div class="chip-row">
+          <span class="chip">Workshops &amp; swaps</span>
+          <span class="chip">Outdoor cleanups</span>
+          <span class="chip">Markets &amp; potlucks</span>
+          <span class="chip">Welcome meetups</span>
+        </div>
+      </div>
+      <div class="section-foot">
+        <a href="about.html" class="btn btn-secondary">Read the full story →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <p>Sunnyside Commons · Run by neighbors since 2014 · <a href="mailto:hello@sunnysidecommons.org">hello@sunnysidecommons.org</a> · <a href="contact.html">Get in touch</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

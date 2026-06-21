@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — Sunnyside Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="frame-strip"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="dot"></span> Sunnyside Commons</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html" class="active">Events</a></li>
+      <li><a href="join.html">Join</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <span class="eyebrow-pin">📌 WHAT'S POSTED</span>
+    <h1 class="hero-title">The full board</h1>
+    <p class="hero-sub">Everything coming up, posted by the neighbors running it. Filter by type or search for something specific.</p>
+  </header>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="search-row">
+        <input type="text" id="eventSearch" placeholder="Search events…" aria-label="Search events">
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="outdoors">Outdoors</button>
+        <button class="filter-btn" data-filter="social">Social</button>
+        <button class="filter-btn" data-filter="workshop">Workshop</button>
+        <button class="filter-btn" data-filter="market">Market</button>
+      </div>
+
+      <div class="note-grid" id="noteGrid">
+        <article class="note" data-category="market">
+          <span class="pin pin--red"></span>
+          <p class="note-date">EVERY SAT · 8:00–1:00</p>
+          <h3 class="note-title">Farmers Market on the Green</h3>
+          <p class="note-location">📍 Commons Green</p>
+          <p class="note-desc">Local produce, baked goods, and whoever's pickling this week.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="outdoors">
+          <span class="pin pin--green"></span>
+          <p class="note-date">FIRST SUN · 9:00 AM</p>
+          <h3 class="note-title">Community Garden Workday</h3>
+          <p class="note-location">📍 Maple St. Garden</p>
+          <p class="note-desc">Weeding, mulching, and coffee. Gloves provided, knees your own.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="workshop">
+          <span class="pin pin--navy"></span>
+          <p class="note-date">3RD THU · 6:00 PM</p>
+          <h3 class="note-title">Repair Café: Fix It, Don't Toss It</h3>
+          <p class="note-location">📍 Library Annex</p>
+          <p class="note-desc">Bring a broken toaster, lamp, or chair. Leave with one that works.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="social">
+          <span class="pin pin--red"></span>
+          <p class="note-date">LAST FRI · 6:30 PM</p>
+          <h3 class="note-title">Neighbors' Potluck Supper</h3>
+          <p class="note-location">📍 Community Hall</p>
+          <p class="note-desc">Bring a dish, take home a different dish. Tradition, not a rule.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="outdoors">
+          <span class="pin pin--green"></span>
+          <p class="note-date">2ND SAT · 9:00 AM</p>
+          <h3 class="note-title">Park Cleanup &amp; Coffee</h3>
+          <p class="note-location">📍 Riverside Park</p>
+          <p class="note-desc">An hour of trash bags, then coffee on the dock. Bags and gloves on us.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="social">
+          <span class="pin pin--navy"></span>
+          <p class="note-date">JUL 18 · 8:30 PM</p>
+          <h3 class="note-title">Movie Night on the Green</h3>
+          <p class="note-location">📍 Commons Green</p>
+          <p class="note-desc">Bring a blanket. We bring the projector and the popcorn machine.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="social">
+          <span class="pin pin--red"></span>
+          <p class="note-date">1ST TUE · 10:00 AM</p>
+          <h3 class="note-title">Newcomer Welcome Coffee</h3>
+          <p class="note-location">📍 The Corner Café</p>
+          <p class="note-desc">New to the block? Come meet a few neighbors and get the real map.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+
+        <article class="note" data-category="workshop">
+          <span class="pin pin--green"></span>
+          <p class="note-date">JUL 25 · 1:00 PM</p>
+          <h3 class="note-title">Pottery &amp; Print Workshop</h3>
+          <p class="note-location">📍 Maker Room</p>
+          <p class="note-desc">Hand-build a mug or pull a print. All materials included, all skill levels.</p>
+          <a class="note-rsvp" href="contact.html">Details →</a>
+        </article>
+      </div>
+
+      <p class="no-results" id="noResults">Nothing posted that matches — try a different search or filter.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <p>Sunnyside Commons · Run by neighbors since 2014 · <a href="mailto:hello@sunnysidecommons.org">hello@sunnysidecommons.org</a> · <a href="contact.html">Get in touch</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

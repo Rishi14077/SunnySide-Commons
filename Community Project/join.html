@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join — Sunnyside Commons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="frame-strip"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="dot"></span> Sunnyside Commons</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="join.html" class="active">Join</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <span class="eyebrow-pin">📌 GET INVOLVED</span>
+    <h1 class="hero-title">Pin yourself to the board</h1>
+    <p class="hero-sub">Get an email when something new goes up, or take on one of the small jobs that keep the board running.</p>
+  </header>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="form-banner">
+        <h2 class="join-title">Join the mailing list</h2>
+        <p class="join-sub">One email when something new gets posted. No spam, no daily digest, no algorithm deciding what you see.</p>
+        <form class="site-form" id="joinForm" novalidate>
+          <input type="text" id="joinName" placeholder="Your name" autocomplete="name" required>
+          <input type="email" id="joinEmail" placeholder="you@email.com" autocomplete="email" required>
+          <button type="submit" class="btn btn-primary">Pin me to the board</button>
+        </form>
+        <p class="form-error" id="formError">That email doesn't look quite right — mind double-checking it?</p>
+        <p class="form-msg" id="formMsg">📌 You're on the board! Watch your inbox for the next posting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-label">Open roles</div>
+        <h2 class="section-title">Small jobs, real difference</h2>
+      </div>
+      <div class="role-grid">
+        <div class="role-card">
+          <h3 class="role-title">Event Poster</h3>
+          <p class="role-desc">~30 min/week. Add new postings to the board and retire old ones.</p>
+        </div>
+        <div class="role-card">
+          <h3 class="role-title">Garden Steward</h3>
+          <p class="role-desc">Monthly. Help run the first-Sunday workday at the Maple St. garden.</p>
+        </div>
+        <div class="role-card">
+          <h3 class="role-title">Repair Café Host</h3>
+          <p class="role-desc">Monthly evening. Bring tools, patience, and a knack for fixing things.</p>
+        </div>
+        <div class="role-card">
+          <h3 class="role-title">Newcomer Greeter</h3>
+          <p class="role-desc">Monthly morning. Show up to welcome coffee and make introductions.</p>
+        </div>
+      </div>
+      <div class="section-foot">
+        <a href="mailto:hello@sunnysidecommons.org?subject=I'd%20like%20to%20help" class="btn btn-secondary">Email us about a role →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <p>Sunnyside Commons · Run by neighbors since 2014 · <a href="mailto:hello@sunnysidecommons.org">hello@sunnysidecommons.org</a> · <a href="contact.html">Get in touch</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
